@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:06:11.672122+00:00",
+  "generated_at": "2026-12-01T19:18:27.851890+00:00",
   "origin": "Public GitHub metadata and attributed Wikipedia excerpts; untrusted until reviewed",
   "repositories": [
     {
@@ -7,39 +7,39 @@
       "url": "https://github.com/fastapi/fastapi",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "license": "MIT",
-      "stars": 105124,
-      "updated": "2026-11-24T11:14:37Z"
+      "stars": 105152,
+      "updated": "2026-12-01T18:58:30Z"
     },
     {
       "name": "streamlit/streamlit",
       "url": "https://github.com/streamlit/streamlit",
       "description": "Streamlit — The agent-native framework for data apps and dashboards.",
       "license": "Apache-2.0",
-      "stars": 46572,
-      "updated": "2026-12-01T00:43:34Z"
+      "stars": 46585,
+      "updated": "2026-12-01T19:18:13Z"
     },
     {
       "name": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "license": "MIT",
-      "stars": 188655,
-      "updated": "2026-12-01T02:05:42Z"
+      "stars": 188747,
+      "updated": "2026-12-01T19:18:13Z"
     },
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "license": "Apache-2.0",
-      "stars": 169442,
-      "updated": "2026-12-01T02:04:02Z"
+      "stars": 169484,
+      "updated": "2026-12-01T19:08:04Z"
     },
     {
       "name": "SYSTRAN/faster-whisper",
       "url": "https://github.com/SYSTRAN/faster-whisper",
       "description": "Faster Whisper transcription with CTranslate2",
       "license": "MIT",
-      "stars": 27134,
+      "stars": 27159,
       "updated": "2026-11-25T18:03:50Z"
     },
     {
@@ -47,7 +47,7 @@
       "url": "https://github.com/OHF-Voice/piper1-gpl",
       "description": "Fast and local neural text-to-speech engine",
       "license": "GPL-3.0",
-      "stars": 6484,
+      "stars": 6492,
       "updated": "2026-11-30T20:36:16Z"
     }
   ],
@@ -74,9 +74,9 @@
       "topic": "software engineering"
     },
     {
-      "title": "Reverse engineering",
-      "url": "https://en.wikipedia.org/wiki/Reverse_engineering",
-      "excerpt": "Reverse engineering (also known as backwards engineering or back engineering) is a process or method through which one attempts to understand through deductive reasoning how a previously made device, process, system, or piece of software accomplishes",
+      "title": "Software engineering professionalism",
+      "url": "https://en.wikipedia.org/wiki/Software_engineering_professionalism",
+      "excerpt": "Software engineering professionalism is a movement to make software engineering a profession, with aspects such as degree and certification programs, professional associations, professional ethics, and government licensing.  The field is a licensed d",
       "license": "CC BY-SA (Wikipedia excerpt)",
       "topic": "software engineering"
     },
@@ -88,9 +88,9 @@
       "topic": "mechanical engineering"
     },
     {
-      "title": "Glossary of mechanical engineering",
-      "url": "https://en.wikipedia.org/wiki/Glossary_of_mechanical_engineering",
-      "excerpt": "Most of the terms listed in Wikipedia glossaries are already defined and explained within Wikipedia itself.  However, glossaries like this one are useful for looking up, comparing and reviewing large numbers of terms together.  You can help enhance t",
+      "title": "List of engineering branches",
+      "url": "https://en.wikipedia.org/wiki/List_of_engineering_branches",
+      "excerpt": "Engineering is the discipline and profession that applies scientific theories, mathematical methods, and empirical evidence to design, create, and analyze technological solutions, balancing technical requirements with concerns or constraints on safet",
       "license": "CC BY-SA (Wikipedia excerpt)",
       "topic": "mechanical engineering"
     }
