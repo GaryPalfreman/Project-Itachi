@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:56:03.316461+00:00",
+  "generated_at": "2026-12-15T05:10:37.940245+00:00",
   "origin": "Public GitHub metadata and attributed Wikipedia excerpts; untrusted until reviewed",
   "repositories": [
     {
@@ -7,39 +7,39 @@
       "url": "https://github.com/fastapi/fastapi",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "license": "MIT",
-      "stars": 105378,
-      "updated": "2026-12-11T22:44:54Z"
+      "stars": 105398,
+      "updated": "2026-12-14T18:08:29Z"
     },
     {
       "name": "streamlit/streamlit",
       "url": "https://github.com/streamlit/streamlit",
       "description": "Streamlit — The agent-native framework for data apps and dashboards.",
       "license": "Apache-2.0",
-      "stars": 46755,
-      "updated": "2026-12-14T07:01:42Z"
+      "stars": 46763,
+      "updated": "2026-12-15T04:38:34Z"
     },
     {
       "name": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "license": "MIT",
-      "stars": 190159,
-      "updated": "2026-12-13T19:51:45Z"
+      "stars": 190186,
+      "updated": "2026-12-15T04:13:23Z"
     },
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "license": "Apache-2.0",
-      "stars": 169808,
-      "updated": "2026-12-14T07:42:35Z"
+      "stars": 169836,
+      "updated": "2026-12-14T23:31:15Z"
     },
     {
       "name": "SYSTRAN/faster-whisper",
       "url": "https://github.com/SYSTRAN/faster-whisper",
       "description": "Faster Whisper transcription with CTranslate2",
       "license": "MIT",
-      "stars": 27492,
+      "stars": 27514,
       "updated": "2026-11-25T18:03:50Z"
     },
     {
@@ -47,8 +47,8 @@
       "url": "https://github.com/OHF-Voice/piper1-gpl",
       "description": "Fast and local neural text-to-speech engine",
       "license": "GPL-3.0",
-      "stars": 6628,
-      "updated": "2026-12-13T21:59:10Z"
+      "stars": 6634,
+      "updated": "2026-12-14T16:22:40Z"
     }
   ],
   "references": [
